@@ -1,9 +1,9 @@
 How do you win?
-
+beat your score
 How do you lose?
-
+touch the pole
 How do you play the game/ controls?
-
+click space to fly 
 What sprites are involved? 
 
 How does each sprite behave? 
