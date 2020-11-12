@@ -26,6 +26,20 @@ What variables/ constants will you need?
    const PIPE_WIDTH.
    var pipeHeight. 
    var pipeXspeed. 
+(data type number)
+
+game Run = true (this is to control gameplay and game Over screen).
+pip count = the amount of pipes per game
 
 Update the sprite behavior to be pseudo code with conditions and vars 
-words
+
+array
+pipes 
+functions 
+player move
+pipemove
+jump
+Mainloop func 
+controls the entire game
+   
+
