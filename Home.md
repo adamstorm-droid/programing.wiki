@@ -28,3 +28,4 @@ What variables/ constants will you need?
    var pipeXspeed. 
 
 Update the sprite behavior to be pseudo code with conditions and vars 
+words
